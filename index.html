@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — درب التراث | Privacy Policy — Heritage Trail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #C4872A;
+    --bg: #FAFAF6;
+    --card: #FFFFFF;
+    --text: #1A1714;
+    --text-2: #6B5B45;
+    --hint: #9E8E7A;
+    --border: #E8E0D4;
+    --dark-brown: #1A1714;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E0B08;
+      --card: #15110D;
+      --text: #F5EEE4;
+      --text-2: #B8A990;
+      --hint: #8C7E66;
+      --border: #332B22;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Tajawal', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+  body[dir="ltr"] { font-family: 'Inter', 'Tajawal', -apple-system, sans-serif; }
+
+  .nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--card); border-bottom: 1px solid var(--border);
+    padding: 14px 20px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-icon {
+    width: 32px; height: 32px; border-radius: 8px;
+    background: var(--dark-brown); color: var(--primary);
+    display: flex; align-items: center; justify-content: center; font-size: 18px;
+  }
+  .lang-switch button {
+    background: transparent; border: 1px solid var(--border); color: var(--text);
+    padding: 6px 12px; border-radius: 8px; cursor: pointer;
+    font-family: inherit; font-size: 13px; font-weight: 600;
+  }
+  .lang-switch button.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 28px; margin: 0 0 6px; color: var(--text); }
+  .subtitle { color: var(--text-2); margin: 0 0 8px; font-size: 14px; }
+  .updated { color: var(--hint); font-size: 12px; margin-bottom: 28px; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px; margin-bottom: 14px;
+  }
+  .card h2 {
+    font-size: 16px; margin: 0 0 10px; color: var(--text);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card h2::before {
+    content: ''; width: 4px; height: 18px; background: var(--primary); border-radius: 2px;
+  }
+  .card p { margin: 0; color: var(--text-2); font-size: 14px; line-height: 1.9; }
+
+  footer {
+    text-align: center; color: var(--hint); font-size: 12px; padding: 24px 20px;
+    border-top: 1px solid var(--border); margin-top: 20px;
+  }
+  footer a { color: var(--primary); text-decoration: none; }
+
+  .hidden { display: none; }
+</style>
+</head>
+<body dir="rtl" lang="ar">
+
+<nav class="nav">
+  <div class="brand">
+    <span class="brand-icon">🏛</span>
+    <span id="brandText">درب التراث</span>
+  </div>
+  <div class="lang-switch">
+    <button id="btnAr" class="active" onclick="setLang('ar')">العربية</button>
+    <button id="btnEn" onclick="setLang('en')">English</button>
+  </div>
+</nav>
+
+<!-- ─────────────── ARABIC ─────────────── -->
+<main class="container" id="content-ar">
+  <h1>سياسة الخصوصية</h1>
+  <p class="subtitle">تطبيق درب التراث</p>
+  <p class="updated">آخر تحديث: 6 مايو 2026</p>
+
+  <section class="card">
+    <h2>البيانات التي يجمعها التطبيق</h2>
+    <p>تطبيق "درب التراث" لا يجمع أي بيانات شخصية. لا يطلب التطبيق إنشاء حساب، ولا يطلب الاسم أو البريد الإلكتروني أو رقم الهاتف، ولا يستخدم أي خدمات تتبع أو إعلانات.</p>
+  </section>
+
+  <section class="card">
+    <h2>البيانات المحفوظة محليًا</h2>
+    <p>يحفظ التطبيق قائمة المواقع المضافة إلى المفضلة والمواقع المُزارة على جهازك فقط باستخدام الذاكرة المحلية (UserDefaults / SharedPreferences). هذه البيانات لا تُرسل إلى أي خادم ولا تُشاركها مع أي طرف ثالث، ويمكنك حذفها بحذف التطبيق.</p>
+  </section>
+
+  <section class="card">
+    <h2>الموقع الجغرافي</h2>
+    <p>لا يطلب التطبيق صلاحية الوصول إلى موقعك الجغرافي. خريطة المواقع التاريخية تعرض إحداثيات ثابتة معروفة مسبقًا.</p>
+  </section>
+
+  <section class="card">
+    <h2>الاتصال بالشبكة</h2>
+    <p>يستخدم التطبيق الإنترنت فقط لتحميل بلاطات الخريطة من خوادم OpenStreetMap وCARTO، وتحميل صور المواقع التراثية من Wikimedia Commons. لا تُرسل أي معلومات تخصك إلى هذه الخدمات.</p>
+  </section>
+
+  <section class="card">
+    <h2>الروابط الخارجية</h2>
+    <p>عند الضغط على "افتح في تطبيق الخرائط" يفتح التطبيق Apple Maps أو Google Maps أو متصفحك لعرض الموقع. تخضع هذه الخدمات الخارجية لسياسات خصوصيتها الخاصة.</p>
+  </section>
+
+  <section class="card">
+    <h2>تقارير الأعطال (اختياري)</h2>
+    <p>قد يستخدم الإصدار الإنتاجي من التطبيق خدمة Sentry لجمع تقارير الأعطال التقنية فقط (Stack Traces) لتحسين الاستقرار. لا تتضمن هذه التقارير أي بيانات شخصية أو محتوى من تفاعلك مع التطبيق.</p>
+  </section>
+
+  <section class="card">
+    <h2>الأطفال</h2>
+    <p>التطبيق مناسب لجميع الأعمار ولا يجمع أي بيانات من الأطفال أو الكبار.</p>
+  </section>
+
+  <section class="card">
+    <h2>التحديثات على هذه السياسة</h2>
+    <p>قد تُحدَّث هذه السياسة من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ "آخر تحديث" أعلاه.</p>
+  </section>
+
+  <section class="card">
+    <h2>التواصل</h2>
+    <p>لأي استفسار يخص هذه السياسة، راسلنا على البريد: <a href="mailto:feedback@horizontech.app" style="color: var(--primary);">feedback@horizontech.app</a></p>
+  </section>
+</main>
+
+<!-- ─────────────── ENGLISH ─────────────── -->
+<main class="container hidden" id="content-en">
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Heritage Trail App</p>
+  <p class="updated">Last updated: May 6, 2026</p>
+
+  <section class="card">
+    <h2>Data We Collect</h2>
+    <p>Heritage Trail does <strong>NOT</strong> collect any personal data. The app does not require account creation, and does not request your name, email address, or phone number. It does not use any tracking or advertising services.</p>
+  </section>
+
+  <section class="card">
+    <h2>Locally Stored Data</h2>
+    <p>The app stores your favorite sites and visited sites only on your device using local storage (UserDefaults / SharedPreferences). This data is never transmitted to any server and is not shared with any third party. You can delete it by uninstalling the app.</p>
+  </section>
+
+  <section class="card">
+    <h2>Geographic Location</h2>
+    <p>The app does <strong>NOT</strong> request access to your geographic location. The map of heritage sites displays fixed, pre-known coordinates.</p>
+  </section>
+
+  <section class="card">
+    <h2>Network Connectivity</h2>
+    <p>The app uses the internet only to load map tiles from OpenStreetMap and CARTO servers, and to load heritage site images from Wikimedia Commons. No personal information about you is sent to these services.</p>
+  </section>
+
+  <section class="card">
+    <h2>External Links</h2>
+    <p>When you tap "Open in Maps", the app launches Apple Maps, Google Maps, or your browser to display the location. These external services are governed by their own privacy policies.</p>
+  </section>
+
+  <section class="card">
+    <h2>Crash Reports (Optional)</h2>
+    <p>The production build of the app may use the Sentry service to collect technical crash reports only (stack traces) to improve stability. These reports do not include any personal data or content of your interactions with the app.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>The app is suitable for all ages and does not collect any data from children or adults.</p>
+  </section>
+
+  <section class="card">
+    <h2>Updates to This Policy</h2>
+    <p>This policy may be updated from time to time. Any changes will be published on this page with an updated "Last updated" date above.</p>
+  </section>
+
+  <section class="card">
+    <h2>Contact</h2>
+    <p>For any questions about this policy, please email us at: <a href="mailto:feedback@horizontech.app" style="color: var(--primary);">feedback@horizontech.app</a></p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Heritage Trail · درب التراث
+</footer>
+
+<script>
+  function setLang(lang) {
+    const isAr = lang === 'ar';
+    document.body.dir = isAr ? 'rtl' : 'ltr';
+    document.body.lang = lang;
+    document.documentElement.lang = lang;
+    document.getElementById('content-ar').classList.toggle('hidden', !isAr);
+    document.getElementById('content-en').classList.toggle('hidden', isAr);
+    document.getElementById('btnAr').classList.toggle('active', isAr);
+    document.getElementById('btnEn').classList.toggle('active', !isAr);
+    document.getElementById('brandText').textContent = isAr ? 'درب التراث' : 'Heritage Trail';
+    document.title = isAr
+      ? 'سياسة الخصوصية — درب التراث'
+      : 'Privacy Policy — Heritage Trail';
+  }
+  // Auto-detect browser language
+  if (navigator.language && navigator.language.startsWith('en')) {
+    setLang('en');
+  }
+</script>
+
+</body>
+</html>
